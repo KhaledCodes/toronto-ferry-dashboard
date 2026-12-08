@@ -1,19 +1,15 @@
 {
   "prediction_date": "2026-12-09",
   "day_of_week_name": "Wednesday",
-  "predicted_redemptions": 889,
+  "predicted_redemptions": 886,
   "confidence_interval": {
-    "lower": 613,
-    "upper": 1165,
+    "lower": 610,
+    "upper": 1162,
     "level": 0.8
   },
   "context": {
     "same_dow_avg": 1543,
     "last_7d": [
-      {
-        "date": "2026-12-01",
-        "redemptions": 787
-      },
       {
         "date": "2026-12-02",
         "redemptions": 765
@@ -37,12 +33,18 @@
       {
         "date": "2026-12-07",
         "redemptions": 691
+      },
+      {
+        "date": "2026-12-08",
+        "redemptions": 858,
+        "nowcast": true,
+        "observed_pct": 77
       }
     ]
   },
   "model_info": {
     "validation_mae": 189,
     "validation_r2": 0.461,
-    "generated_at": "2026-12-08T11:30:16Z"
+    "generated_at": "2026-12-08T22:51:01Z"
   }
 }
