@@ -1,10 +1,10 @@
 {
   "prediction_date": "2026-12-21",
   "day_of_week_name": "Monday",
-  "predicted_redemptions": 772,
+  "predicted_redemptions": 778,
   "confidence_interval": {
-    "lower": 545,
-    "upper": 999,
+    "lower": 551,
+    "upper": 1005,
     "level": 0.8
   },
   "context": {
@@ -45,6 +45,6 @@
   "model_info": {
     "validation_mae": 143,
     "validation_r2": 0.669,
-    "generated_at": "2026-12-20T08:55:39Z"
+    "generated_at": "2026-12-20T14:59:20Z"
   }
 }
