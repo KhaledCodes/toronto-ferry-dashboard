@@ -1,10 +1,10 @@
 {
   "prediction_date": "2027-01-02",
   "day_of_week_name": "Saturday",
-  "predicted_redemptions": 1440,
+  "predicted_redemptions": 1221,
   "confidence_interval": {
-    "lower": 1136,
-    "upper": 1744,
+    "lower": 917,
+    "upper": 1525,
     "level": 0.8
   },
   "context": {
@@ -36,15 +36,15 @@
       },
       {
         "date": "2027-01-01",
-        "redemptions": 952,
+        "redemptions": 908,
         "nowcast": true,
-        "observed_pct": 77
+        "observed_pct": 84
       }
     ]
   },
   "model_info": {
     "validation_mae": 175,
     "validation_r2": 0.464,
-    "generated_at": "2027-01-01T23:01:30Z"
+    "generated_at": "2027-01-02T04:10:27Z"
   }
 }
